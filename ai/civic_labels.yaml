@@ -1,0 +1,5 @@
+train: ./datasets/train/images
+val: ./datasets/val/images
+
+nc: 7
+names: ['Pothole', 'Garbage', 'Water Leakage', 'Sewage Overflow', 'Broken Street Light', 'Road Damage', 'Illegal Dumping']
